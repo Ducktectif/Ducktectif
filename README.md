@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://ducktectif.github.io/img/avatar.png" width="170" alt="A pixel-art duck in a detective hat">
+  <img src="https://ducktectif.github.io/img/avatar-round.png" width="170" alt="A pixel-art duck in a detective hat">
 </p>
 
 <h1 align="center">ducktectif</h1>
