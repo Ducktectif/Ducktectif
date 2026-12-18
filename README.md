@@ -28,7 +28,7 @@ Street View duels for 1v1, 2v2 or free for all, with a casino Owner who spins a 
 <a href="https://ducktectif.github.io/projects/duckguessr.html">Case file</a> · <a href="https://github.com/Ducktectif/duckguessr-releases">Repository</a>
 </td>
 <td width="50%" valign="top" align="center">
-<a href="https://ducktectif.github.io/projects/tamagotchi.html"><img src="https://ducktectif.github.io/img/tamagotchi/pato-sm.webp" alt="" height="180"></a><br>
+<a href="https://ducktectif.github.io/projects/tamagotchi.html"><img src="https://ducktectif.github.io/img/tamagotchi/render-sm.webp" alt="" height="180"></a><br>
 <sub>CASE 02 · DELIVERED</sub>
 <h3>Tamagotchi Duck edition</h3>
 An ESP32 with a colour screen inside a 3D printed egg: ten minigames, a chess engine that runs on the board and updates over WiFi.<br><br>
