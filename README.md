@@ -14,12 +14,13 @@
   <a href="https://ko-fi.com/ducktectif"><img src="https://img.shields.io/badge/Ko--fi-buy_the_duck_a_coffee-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Ko-fi"></a>
 </p>
 
-> [!TIP]
-> **Witnesses wanted (testers, really).** Kamo and DuckPad, my two Android apps, need people to try them before they come out on Google Play. All it takes is an Android phone and a Google account.
->
-> [See how it works and sign up](https://ducktectif.github.io/testers.html) · [en español](https://ducktectif.github.io/es/testers.html)
->
-> Got an opinion, an idea or a bug for any of my projects? Drop it in the [tip line](https://ducktectif.github.io/#tips).
+<p align="center">
+  <a href="https://ducktectif.github.io/testers.html"><img src="img/testers-wanted.png" width="760" alt="Witnesses wanted (testers, really): Kamo and DuckPad need Android testers before they reach Google Play. Sign me up as a tester."></a>
+</p>
+
+<p align="center">
+  <a href="https://ducktectif.github.io/testers.html"><b>How it works and sign-up</b></a> · <a href="https://ducktectif.github.io/es/testers.html">en español</a> · Got an opinion, an idea or a bug? Drop it in the <a href="https://ducktectif.github.io/#tips">tip line</a>.
+</p>
 
 ## Case files
 
